@@ -1,12 +1,8 @@
-<!-- PROJECT LOGO -->
 <br />
 <div align="center">
 <h3 align="center" id="readme-top">Guia - OTClient Redemption Web</h3>
 </div>
 
-
-
-<!-- TABLE OF CONTENTS -->
 <details>
   <summary>Sumário</summary>
   <ol>
@@ -112,6 +108,8 @@ vcpkg install abseil[cxx17]:wasm32-emscripten "--overlay-ports=D:\otclient\brows
    ```   
    vcpkg install cpp-httplib:wasm32-emscripten discord-rpc:wasm32-emscripten liblzma:wasm32-emscripten libogg:wasm32-emscripten libvorbis:wasm32-emscripten nlohmann-json:wasm32-emscripten openal-soft:wasm32-emscripten openssl:wasm32-emscripten parallel-hashmap:wasm32-emscripten protobuf:wasm32-emscripten pugixml:wasm32-emscripten stduuid:wasm32-emscripten zlib:wasm32-emscripten asio:wasm32-emscripten physfs:wasm32-emscripten "--overlay-ports=D:\otclient\browser\overlay-ports"
    ```
+   
+  > Se tiver problemas, remova o arquivo vcpkg.json da pasta
  4. Compile [LUA 5.1](https://github.com/rangercyh/lua5.1) e mova o código fonte e a lib para `browser/include/lua51`
     * Luajit não funciona em navegadores, então precisaremos usar o LUA 5.1. Além disso, a versão 5.1 não está disponível no vcpkg. 
     * Para compilar com o emscripten, edite o arquivo `Makefile` e altere o campo

@@ -3,6 +3,8 @@
 <h3 align="center" id="readme-top">Guia - OTClient Redemption Web</h3>
 </div>
 
+
+
 <details>
   <summary>Sumário</summary>
   <ol>
@@ -39,6 +41,7 @@ OTClient Redemption versão web, utilizado para se conectar a OT Servers com sup
 Para verificar se o client base abre em seu navegador, [acesse a demo](https://demo.otarchive.com). Essa versão não contém assets.
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ## Testando a versão modular
 
 Idealmente você irá compilar sua própria versão com os arquivos necessários pré-carregados como na demo, incluindo seus assets. Dito isso, você consegue testar rapidamente o OTClient Web completo, utilizando a versão modular do OTArchive.

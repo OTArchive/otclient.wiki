@@ -34,7 +34,7 @@
 
 ## Sobre o projeto
 
-OTClient Redemption adaptado para rodar em navegadores web, utilizado para se conectar a OT Servers com suporte a websockets (via proxy ou nativo). Adaptado por [OTArchive](https://otarchive.com) / [OTServList Brasil](https://otservlist.com.br).
+OTClient Redemption adaptado para rodar em navegadores web (WebGL2), utilizado para se conectar a OT Servers com suporte a websockets (via proxy ou nativo). Adaptado por [OTArchive](https://otarchive.com) / [OTServList Brasil](https://otservlist.com.br).
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 

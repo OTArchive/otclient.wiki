@@ -247,10 +247,15 @@ Você também pode optar por configurar as headers utilizando as Regras de Trans
 ### Alternativas
 Você pode utilizar certificados Let's Encrypt e configura-los em seu servidor web e no Websockify para que eles recebam as conexões diretamente.
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## Customização
 Altere o arquivo `browser/shell.html` para customizar a página html que será gerada.
 Utilize mods e módulos lua conforme de costume.
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ## Categoria Web na OTServList Brasil
 Disponibilizou um client web para seus jogadores? Envie um email para contato@otservlist.com.br e adicionaremos o seu servidor na categoria, com um botão "Jogar Agora".
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>

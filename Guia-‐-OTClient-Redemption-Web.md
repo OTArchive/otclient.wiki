@@ -185,7 +185,7 @@ application/wasm para .wasm
 application/octet-stream para .data
 ```
 
-Lembrando que as conexões agora só funcionaram por meio de HTTPS e WSS, então seu server precisa ter suporte.
+Lembrando que as conexões agora só funcionarão por meio de HTTPS e WSS, então seu server precisa ter suporte.
 
 ### Exemplo de server websocket
 MariaDB + Canary + AAC + nginx + websockify + cloudflare

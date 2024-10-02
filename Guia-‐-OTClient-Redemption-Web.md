@@ -77,7 +77,7 @@ Coloque o arquivo .htaccess na mesma pasta do arquivo .zip.
 ### Conexão
 
 Com os arquivos instalados, a opção "Play" irá aparecer. Se seus arquivos estiverem ok, o client irá abrir e estará pronto para uso. <br/>
-A versão modular utiliza a porta 443 para login e conexão.
+A versão modular utiliza a porta 443 para conexão (no lugar da 7172).
 Para que o client possa se conectar, é necessário que o servidor de login e de jogo utilize SSL/TLS.<br/>
 A fim de facilitar testes e a adoção, a [OTServList Brasil](https://otservlist.com.br) está disponibilizando (temporariamente) um servidor 13.40  simples e limitado (20 players, 200 ping) com suporte a websockets. Você poderá utiliza-lo para testar o client.<br/>
 Criar conta:

@@ -39,7 +39,8 @@ OTClient Redemption adaptado para rodar em navegadores web (WebGL2), utilizado p
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## Testando a demo
-Para verificar se o client base abre em seu navegador, [acesse a demo](https://demo.otarchive.com). Essa versão não contém assets.
+Para verificar se o client base abre em seu navegador, [acesse a demo](https://demo.otarchive.com). Essa versão não contém assets.<br/>
+[Source da demo](https://github.com/OTArchive/otclient-web-demo).
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 

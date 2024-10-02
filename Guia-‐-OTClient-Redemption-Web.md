@@ -192,7 +192,7 @@ MariaDB + Canary + AAC + nginx + websockify + cloudflare
 **Essa opção não é recomendada para servidores médios/grandes e deve servir apenas para testes.**
 >A cloudflare permite conexões wss, mas pode limita-la dependendo do uso. (Free)
 
-Utilizando o proxy Cloudflare + nginx, podemos facilmente configurar conexões seguras para nossos endpoints.
+Utilizando o nginx para fazer proxy e a Cloudflare com SSL Flexível, podemos facilmente configurar conexões seguras para nossos endpoints.
 
 Exemplo de configuração nginx para receber conexões wss na porta 443 e enviar para a 7979 (a qual o websockify estará ouvindo):
 ```nginx

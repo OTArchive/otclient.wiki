@@ -113,7 +113,7 @@ vcpkg install abseil[cxx17]:wasm32-emscripten "--overlay-ports=D:\otclient\brows
    ```
    
   > Se tiver problemas, remova o arquivo vcpkg.json da pasta
- 4. Compile [LUA 5.1](https://github.com/rangercyh/lua5.1) e mova o código fonte e a lib para `browser/include/lua51`
+ 4. Compile [LUA 5.1](https://github.com/rangercyh/lua5.1) utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripten e mova o código fonte e a lib para `browser/include/lua51`
     * Luajit não funciona em navegadores, então precisaremos usar o LUA 5.1. Além disso, a versão 5.1 não está disponível no vcpkg. 
     * Para compilar com o emscripten, edite o arquivo `Makefile` e altere o campo
    `CC= gcc` para  `CC= emcc`. Compile utilizando:

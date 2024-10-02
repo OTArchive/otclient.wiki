@@ -26,6 +26,7 @@
     <li><a href="#testando-localmente">Testando localmente</a></li>
     <li><a href="#fazendo-o-deploy-da-versão-release">Fazendo o deploy da versão Release</a></li>
     <li><a href="#customização">Customização</a></li>
+    <li><a href="#categoria-web-na-otservlist-brasil">Categoria Web na OTServList Brasil</a></li>
   </ol>
 </details>
 
@@ -249,3 +250,6 @@ Você pode utilizar certificados Let's Encrypt e configura-los em seu servidor w
 ## Customização
 Altere o arquivo `browser/shell.html` para customizar a página html que será gerada.
 Utilize mods e módulos lua conforme de costume.
+
+## Categoria Web na OTServList Brasil
+Disponibilizou um client web para seus jogadores? Envie um email para contato@otservlist.com.br e adicionaremos o seu servidor na categoria, com um botão "Jogar Agora".

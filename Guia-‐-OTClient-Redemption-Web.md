@@ -234,9 +234,9 @@ server {
             return 200;
           }
 
-          if ($request_method ~* '(GET|POST)') {
-            add_header 'Access-Control-Allow-Origin' '*';
-          }
+          #if ($request_method ~* '(GET|POST)') {
+            #add_header 'Access-Control-Allow-Origin' '*';
+          #}
   }
 }
 ```

@@ -39,14 +39,14 @@ OTClient Redemption adaptado para rodar em navegadores web (WebGL2), utilizado p
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## Testando a demo
-Para verificar se o client base abre em seu navegador, [acesse a demo](https://demo.otarchive.com). Essa versão não contém assets.<br/>
+Para verificar se o client base abre em seu navegador, [acesse a demo](https://demo.otarchive.com). Essa versão não contém assets, então não serve para conectar em servidores.<br/>
 [Source da demo](https://github.com/OTArchive/otclient-web-demo).
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## Testando a versão modular
 
-Idealmente você irá compilar sua própria versão com os arquivos necessários pré-carregados como na demo, incluindo seus assets. Dito isso, você consegue testar rapidamente o OTClient Web completo, utilizando a versão modular do OTArchive.
+Idealmente você irá compilar sua própria versão com os arquivos necessários pré-carregados como na demo, incluindo seus assets. Dito isso, você consegue testar rapidamente o OTClient Web completo, utilizando a versão modular do OTArchive. Com essa versão você pode utilizar seus próprios assets e se conectar a um servidor.
 
 ### Pré-requisitos
 

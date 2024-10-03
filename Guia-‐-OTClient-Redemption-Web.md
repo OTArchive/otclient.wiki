@@ -91,6 +91,9 @@ Dados para acessar:
 ip: testaac.otarchive.com/api/login
 port: 443
 ```
+
+> Esse server não está configurado para funcionar com clients normais (desktop).
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## Compilando

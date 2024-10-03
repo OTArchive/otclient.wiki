@@ -94,6 +94,10 @@ port: 443
 
 > Esse server não está configurado para funcionar com clients normais (desktop).
 
+
+Um vídeo mostrando a demo e depois a versão modular conectando:
+https://www.youtube.com/watch?v=sGuYmr728eY
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ## Compilando

@@ -113,6 +113,9 @@ Compile sua própria versão com seus arquivos pré-carregados para download e i
     * Clonar o repositório e rodar bootstrap-vcpkg é suficiente.
  3. Compile as dependências do projeto utilizando o vcpkg
     * O OTClient Web precisa ser compilado com suporte a pthreads, sendo assim, também será necessário compilar algumas dependências com a flag. Para isso, criei overlay-ports para aplicar os patches necessários automaticamente. Estão disponíveis na pasta *browser/overlay-ports*. Altere os comandos para apontar para a pasta correta em seu computador.
+
+  > Remova o arquivo vcpkg.json da pasta para evitar que ele baixe as dependências erradas
+
    ```bash
 vcpkg install abseil[cxx17]:wasm32-emscripten "--overlay-ports=D:\otclient\browser\overlay-ports"
    ```
@@ -120,8 +123,7 @@ vcpkg install abseil[cxx17]:wasm32-emscripten "--overlay-ports=D:\otclient\brows
    ```   
    vcpkg install cpp-httplib:wasm32-emscripten discord-rpc:wasm32-emscripten liblzma:wasm32-emscripten libogg:wasm32-emscripten libvorbis:wasm32-emscripten nlohmann-json:wasm32-emscripten openal-soft:wasm32-emscripten openssl:wasm32-emscripten parallel-hashmap:wasm32-emscripten protobuf:wasm32-emscripten pugixml:wasm32-emscripten stduuid:wasm32-emscripten zlib:wasm32-emscripten asio:wasm32-emscripten physfs:wasm32-emscripten "--overlay-ports=D:\otclient\browser\overlay-ports"
    ```
-   
-  > Se tiver problemas, remova o arquivo vcpkg.json da pasta
+
  4. Compile [LUA 5.1](https://github.com/rangercyh/lua5.1) utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripten e mova o código fonte e a lib para `browser/include/lua51`
     * Luajit não funciona em navegadores, então precisaremos usar o LUA 5.1. Além disso, a versão 5.1 não está disponível no vcpkg. 
     * Para compilar com o emscripten, edite o arquivo `Makefile` e altere o campo

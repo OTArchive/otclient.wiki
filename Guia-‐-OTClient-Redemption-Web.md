@@ -38,6 +38,17 @@ OTClient Redemption adaptado para rodar em navegadores web (WebGL2), utilizado p
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
+
+## Servidores já utilizando o client
+Primeiro servidor a implementar: arm.skalski.pro - ThaisWar with bots 8.6 OTS (by Gesior.pl!)
+
+Criar conta: https://arm.skalski.pro/?subtopic=createaccount
+
+Client: https://webclient.otarchive.com/?gameData=https://downloads-oracle.ots.me/data/MehahWeb860/otclient-otarchive.zip
+
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ## Testando a demo
 Para verificar se o client base abre em seu navegador, [acesse a demo](https://demo.otarchive.com). Essa versão não contém assets, então não serve para conectar em servidores.<br/>
 [Source da demo](https://github.com/OTArchive/otclient-web-demo).

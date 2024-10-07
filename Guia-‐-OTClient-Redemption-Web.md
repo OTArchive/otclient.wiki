@@ -140,7 +140,7 @@ emmake make posix
     * Navegue até a pasta do OTClient
     * Para compilar, precisamos combinar configurações do vcpkg e emscripten, então modifique o comando para os caminhos corretos em seu PC:
     ```bash
-    cmake -G Ninja -S . -B build "-DVCPKG_CHAINLOAD_TOOLCHAIN_FILE=C:\emsdk\upstream\emscripten\cmake\Modules\Platform\Emscripten.cmake" "-DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake"  "-DCMAKE_BUILD_TYPE=Debug" "-DBUILD_STATIC_LIBRARY=ON" "-DTOGGLE_BIN_FOLDER=ON" "-DOPTIONS_ENABLE_IPO=OFF"
+    cmake -G Ninja -S . -B build "-DVCPKG_CHAINLOAD_TOOLCHAIN_FILE=C:\emsdk\upstream\emscripten\cmake\Modules\Platform\Emscripten.cmake" "-DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake"  "-DCMAKE_BUILD_TYPE=Debug" "-DBUILD_STATIC_LIBRARY=ON" "-DTOGGLE_BIN_FOLDER=ON" "-DOPTIONS_ENABLE_IPO=OFF" "-DWEBPORT=7979"
     ```
     * Em seguida, inicie a compilação:
     ```bash

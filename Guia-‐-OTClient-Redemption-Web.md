@@ -62,6 +62,14 @@ Idealmente você irá compilar sua própria versão com os arquivos necessários
 ### Pré-requisitos
 
 Você vai precisar de um arquivo .zip contendo o **init.lua**, as pastas **data**, **modules** e demais que irá utilizar. Utilize arquivos compatíveis com o [OTClient Redemption](https://github.com/mehah/otclient).
+
+Altere `g_game.loginWorld` em `modules/client_entergame/characterlist.lua` para apontar para o ip e porta do game world do server que deseja se conectar, exemplo:
+```lua
+g_game.loginWorld(G.account, G.password, charInfo.worldName, 'testserver.otarchive.com', 443,
+                      charInfo.characterName, G.authenticatorToken, G.sessionKey)
+```
+**A porta padrão do game world é a 7172, se não alterar, ela será automaticamente redirecionada para a 443.**
+
 Existem duas opções:
 * .zip local
 * .zip remoto

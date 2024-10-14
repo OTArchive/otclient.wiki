@@ -243,7 +243,7 @@ server {
   }
 }
 ```
-Se for utilizar essa configuração, compile seu client para utilizar a porta 443.
+Se for utilizar essa configuração, configure seu client para utilizar a porta 443 (exemplo acima, na seção do client modular, arquivo characterlist.lua).
 
 Exemplo de configuração nginx para seu AAC funcionando na porta 3000:
 ```nginx

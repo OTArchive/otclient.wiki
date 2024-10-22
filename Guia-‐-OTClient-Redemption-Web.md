@@ -44,7 +44,7 @@ Primeiro servidor a implementar: arm.skalski.pro - ThaisWar with bots 8.6 OTS (b
 
 Criar conta: https://arm.skalski.pro/?subtopic=createaccount
 
-Client: https://webclient.otarchive.com/?gameData=https://downloads-oracle.ots.me/data/MehahWeb860/otclient-otarchive_2024_10_16.zip&version=afba916
+Client: https://webclient.otarchive.com/?gameData=https://downloads-oracle.ots.me/data/MehahWeb860/otclient-otarchive_2024_10_16.zip&version=4eed1a1
 
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>

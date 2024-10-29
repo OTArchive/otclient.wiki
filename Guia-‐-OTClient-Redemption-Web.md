@@ -76,7 +76,7 @@ Existem duas opções:
 
 Para um teste rápido, utilize o zip armazenado em seu computador para instalar os arquivos e iniciar o client.
 
-Se desejar realizar testes compartilhados com mais pessoas, poderá optar por disponibilizar o arquivo .zip para download em seu servidor, por **meio de link direto**. Para utilizar essa opção, será **necessário** que o servidor utilize **HTTPS** entregue o arquivo com a Header **Access-Control-Allow-Origin: https://webclient.otarchive.com**, para que o OTArchive possa baixar e instalar automaticamente.
+Se desejar realizar testes compartilhados com mais pessoas, poderá optar por disponibilizar o arquivo .zip para download em seu servidor, por **meio de link direto**. Para utilizar essa opção, será **necessário** que o servidor utilize **HTTPS** e entregue o arquivo com a Header **Access-Control-Allow-Origin: https://webclient.otarchive.com**, para que o OTArchive possa baixar e instalar automaticamente.
 Caso seu servidor web tenha suporte para arquivos .htaccess, você poderá criar um com o seguinte conteúdo:
 
   ```htaccess

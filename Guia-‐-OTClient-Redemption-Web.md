@@ -119,7 +119,7 @@ Compile sua própria versão com seus arquivos pré-carregados para download e i
  2. Instale o [vcpkg](https://github.com/microsoft/vcpkg)
     * Clonar o repositório e rodar bootstrap-vcpkg é suficiente.
 
- 3. [Baixe LUA 5.1 compilado para WASM](https://github.com/OTArchive/lua5.1/releases/tag/wasm) ou compile utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripte.
+ 3. [Baixe LUA 5.1 compilado para WASM](https://github.com/OTArchive/lua5.1/releases/tag/wasm) ou compile utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripten.
     * Mova o código fonte e a lib compilada ou extraia a pasta baixada lua51 para `browser/include/lua51`
     * Luajit não funciona em navegadores, então precisaremos usar o LUA 5.1. Além disso, a versão 5.1 não está disponível no vcpkg. 
     * Para compilar com o emscripten, edite o arquivo `Makefile` e altere o campo

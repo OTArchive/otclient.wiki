@@ -165,9 +165,17 @@ Em meus testes utilizei MariaDB, [Canary](https://github.com/opentibiabr/canary)
 *` para permitir solicitações de qualquer origem.
 
 A segunda coisa necessária é suporte a websockets. Por sorte, existem programas que fazem proxy automático de `websockets` para `posix sockets`, como o [Websockify](https://github.com/novnc/websockify).
-Por padrão a porta que o client vai utilizar para se conectar ao jogo será a `7979` e está definida em `src/CMakeLists.txt`. Podemos então, configurar o Websockify para fazer proxy de requisições websocket da porta `7979` para a `7172`:
+
+Por padrão a porta que o client vai utilizar para se conectar ao jogo será a `443`, caso não altere em `characterlist.lua` conforme mencionado anteriormente.
+
+Altere para, por exemplo, 7979 para testar localmente:
+```lua
+g_game.loginWorld(G.account, G.password, charInfo.worldName, localhost, 7979,
+                      charInfo.characterName, G.authenticatorToken, G.sessionKey)
 ```
-websockify -v localhost:7979 localhost:7172
+Podemos então, configurar o Websockify para fazer proxy de requisições websocket da porta `7979` para a `7172`:
+```
+websockify -v localhost:443 localhost:7172
 ```
 
 Utilize o comando `emrun` para testar, conforme mencionado no guia de compilação.

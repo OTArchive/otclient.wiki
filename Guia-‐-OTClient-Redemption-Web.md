@@ -115,38 +115,34 @@ Compile sua própria versão com seus arquivos pré-carregados para download e i
 ### Etapas
  1. Instale o [Emscripten (emsdk)](https://emscripten.org/docs/getting_started/downloads.html)
     * Certifique-se de que o comando `emmake` é reconhecido após a instalação.
+
  2. Instale o [vcpkg](https://github.com/microsoft/vcpkg)
     * Clonar o repositório e rodar bootstrap-vcpkg é suficiente.
- 3. Compile as dependências do projeto utilizando o vcpkg
-    * O OTClient Web precisa ser compilado com suporte a pthreads, sendo assim, também será necessário compilar algumas dependências com a flag. Para isso, criei overlay-ports para aplicar os patches necessários automaticamente. Estão disponíveis na pasta *browser/overlay-ports*. Altere os comandos para apontar para a pasta correta em seu computador.
 
-  > Remova o arquivo vcpkg.json da pasta para evitar que ele baixe as dependências erradas
-
-   ```bash
-vcpkg install abseil[cxx17]:wasm32-emscripten "--overlay-ports=D:\otclient\browser\overlay-ports"
-   ```
-   Em seguida:
-   ```   
-   vcpkg install cpp-httplib:wasm32-emscripten discord-rpc:wasm32-emscripten liblzma:wasm32-emscripten libogg:wasm32-emscripten libvorbis:wasm32-emscripten nlohmann-json:wasm32-emscripten openal-soft:wasm32-emscripten openssl:wasm32-emscripten parallel-hashmap:wasm32-emscripten protobuf:wasm32-emscripten pugixml:wasm32-emscripten stduuid:wasm32-emscripten zlib:wasm32-emscripten asio:wasm32-emscripten physfs:wasm32-emscripten "--overlay-ports=D:\otclient\browser\overlay-ports"
-   ```
-
- 4. Compile [LUA 5.1](https://github.com/rangercyh/lua5.1) utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripten e mova o código fonte e a lib para `browser/include/lua51`
+ 3. [Baixe LUA 5.1 compilado para WASM](https://github.com/OTArchive/lua5.1/releases/tag/wasm) ou compile utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripten e mova o código fonte e a lib para `browser/include/lua51`
     * Luajit não funciona em navegadores, então precisaremos usar o LUA 5.1. Além disso, a versão 5.1 não está disponível no vcpkg. 
     * Para compilar com o emscripten, edite o arquivo `Makefile` e altere o campo
    `CC= gcc` para  `CC= emcc`. Compile utilizando:
    ```bash
 emmake make posix
    ```
- 5. Instale o [CMake](https://cmake.org/download/)
- 6. Instale o [Ninja](https://ninja-build.org/)
-    * Inclua o executável em sua variável de ambiente PATH
+ 4. Instale o [CMake](https://cmake.org/download/)
+ 5. Instale o [Ninja](https://ninja-build.org/)
+    * Crie a variável de ambiente **NINJA** apontando para a pasta contendo o ninja.exe
+![Screenshot 2024-10-29 133508](https://github.com/user-attachments/assets/2fa6390e-4abc-4a05-8f9a-dba3e4503706)
+
+    * Inclua a variável em Path   
+![Screenshot 2024-10-29 133615](https://github.com/user-attachments/assets/41f33c98-f0b2-4346-9683-f2d87d8afe25)
+![Screenshot 2024-10-29 133706](https://github.com/user-attachments/assets/76566b67-b149-4772-96db-cbfce1d85296)
+
+ 6. Limpe as compilações do vcpkg que estão em cache, caso já tenha usado o vcpkg outras vezes. Isso pode ser necessário para garantir que os patches de pthread apliquem corretamente. Então, caso já tenha usado o vcpkg antes, delete a pasta `C:\Users\Usuario\AppData\Local\vcpkg`
 
  7. Compile o client versão **debug**
     * Com a versão debug, você conseguirá testar localmente acessando via `localhost` sem SSL/TLS. Localhost é a única maneira de testar sem precisar de certificado, pois os navegadores exigem.
     * Navegue até a pasta do OTClient
     * Para compilar, precisamos combinar configurações do vcpkg e emscripten, então modifique o comando para os caminhos corretos em seu PC:
     ```bash
-    cmake -G Ninja -S . -B build "-DVCPKG_CHAINLOAD_TOOLCHAIN_FILE=C:\emsdk\upstream\emscripten\cmake\Modules\Platform\Emscripten.cmake" "-DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake"  "-DCMAKE_BUILD_TYPE=Debug" "-DBUILD_STATIC_LIBRARY=ON" "-DTOGGLE_BIN_FOLDER=ON" "-DOPTIONS_ENABLE_IPO=OFF" "-DWEBPORT=7979"
+    cmake -G Ninja -S . -B build "-DVCPKG_CHAINLOAD_TOOLCHAIN_FILE=C:\emsdk\upstream\emscripten\cmake\Modules\Platform\Emscripten.cmake" "-DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake" "-DVCPKG_TARGET_TRIPLET=wasm32-emscripten" "-DVCPKG_OVERLAY_PORTS=C:\otclient\browser\overlay-ports" "-DCMAKE_MAKE_PROGRAM=NINJA" "-DOPTIONS_ENABLE_IPO=OFF" "-DTOGGLE_BIN_FOLDER=ON" "-DCMAKE_BUILD_TYPE=Debug"
     ```
     * Em seguida, inicie a compilação:
     ```bash

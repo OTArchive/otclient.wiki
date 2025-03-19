@@ -114,21 +114,13 @@ Compile sua própria versão com seus arquivos pré-carregados para download e i
 
 ### Etapas
  1. Instale o [Emscripten (emsdk)](https://emscripten.org/docs/getting_started/downloads.html)
-    * Certifique-se de que o comando `emmake` é reconhecido após a instalação.
+    * Utilize a versão `3.1.73`, que pode ser instalada com `./emsdk install 3.1.73`
 
  2. Instale o [vcpkg](https://github.com/microsoft/vcpkg)
     * Clonar o repositório e rodar bootstrap-vcpkg é suficiente.
 
- 3. [Baixe LUA 5.1 compilado para WASM](https://github.com/OTArchive/lua5.1/releases/tag/wasm) ou compile utilizando [make](https://gnuwin32.sourceforge.net/packages/make.htm) e o emscripten.
-    * Mova o código fonte e a lib compilada ou extraia a pasta baixada lua51 para `browser/include/lua51`
-    * Luajit não funciona em navegadores, então precisaremos usar o LUA 5.1. Além disso, a versão 5.1 não está disponível no vcpkg. 
-    * Para compilar com o emscripten, edite o arquivo `Makefile` e altere o campo
-   `CC= gcc` para  `CC= emcc`. Compile utilizando:
-   ```bash
-emmake make posix
-   ```
- 4. Instale o [CMake](https://cmake.org/download/)
- 5. Instale o [Ninja](https://ninja-build.org/)
+ 3. Instale o [CMake](https://cmake.org/download/)
+ 4. Instale o [Ninja](https://ninja-build.org/)
     * Crie a variável de ambiente **NINJA** apontando para a pasta contendo o ninja.exe
 ![Screenshot 2024-10-29 133508](https://github.com/user-attachments/assets/2fa6390e-4abc-4a05-8f9a-dba3e4503706)
 
@@ -136,9 +128,9 @@ emmake make posix
 ![Screenshot 2024-10-29 133615](https://github.com/user-attachments/assets/41f33c98-f0b2-4346-9683-f2d87d8afe25)
 ![Screenshot 2024-10-29 133706](https://github.com/user-attachments/assets/76566b67-b149-4772-96db-cbfce1d85296)
 
- 6. Limpe as compilações do vcpkg que estão em cache, caso já tenha usado o vcpkg outras vezes. Isso pode ser necessário para garantir que os patches de pthread apliquem corretamente. Então, caso já tenha usado o vcpkg antes, delete a pasta `C:\Users\Usuario\AppData\Local\vcpkg`
+ 5. Limpe as compilações do vcpkg que estão em cache, caso já tenha usado o vcpkg outras vezes. Isso pode ser necessário para garantir que os patches de pthread apliquem corretamente. Então, caso já tenha usado o vcpkg antes, delete a pasta `C:\Users\Usuario\AppData\Local\vcpkg`
 
- 7. Compile o client versão **debug**
+ 6. Compile o client versão **debug**
     * Com a versão debug, você conseguirá testar localmente acessando via `localhost` sem SSL/TLS. Localhost é a única maneira de testar sem precisar de certificado, pois os navegadores exigem.
     * Navegue até a pasta do OTClient
     * Para compilar, precisamos combinar configurações do vcpkg e emscripten, então modifique o comando para os caminhos corretos em seu PC:
@@ -153,7 +145,7 @@ emmake make posix
     ```bash
     emrun build/bin/otclient.html
     ```
-8. Compile o client versão **release**
+7. Compile o client versão **release**
     * Altere `"-DCMAKE_BUILD_TYPE=Debug"` para `"-DCMAKE_BUILD_TYPE=Release"` no comando acima.
     * Essa versão só poderá se comunicar com servidores via HTTPS e WSS.
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>

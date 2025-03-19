@@ -167,7 +167,7 @@ g_game.loginWorld(G.account, G.password, charInfo.worldName, localhost, 7979,
 ```
 Podemos então, configurar o Websockify para fazer proxy de requisições websocket da porta `7979` para a `7172`:
 ```
-websockify -v localhost:443 localhost:7172
+websockify -v localhost:7979 localhost:7172
 ```
 
 Utilize o comando `emrun` para testar, conforme mencionado no guia de compilação.
